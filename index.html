@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de Kotlin e Android grátis em jogo: Jetpack Compose, ViewModel e Room · Frog.kt</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender Kotlin do zero e criar aplicativos Android com Jetpack Compose: null safety, ViewModel, corrotinas, Flow, Room, permissões e testes. Em desenho, em português e inglês.">
+<meta name="theme-color" content="#fbf1dc">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/frog-kt/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/frog-kt/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de Kotlin e Android grátis em jogo: Jetpack Compose, ViewModel e Room · Frog.kt">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender Kotlin do zero e criar aplicativos Android com Jetpack Compose: null safety, ViewModel, corrotinas, Flow, Room, permissões e testes. Em desenho, em português e inglês.">
+<meta property="og:url" content="https://yucavalcante.com/frog-kt/">
+<meta property="og:image" content="https://yucavalcante.com/frog-kt/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito+Sans:wght@400;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de Kotlin e Android grátis em jogo: Jetpack Compose, ViewModel e Room · Frog.kt",
+ "description": "Ementa de um jogo grátis para aprender Kotlin do zero e criar aplicativos Android com Jetpack Compose: null safety, ViewModel, corrotinas, Flow, Room, permissões e testes. Em desenho, em português e inglês.",
+ "url": "https://yucavalcante.com/frog-kt/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Iniciante",
+ "teaches": [
+  "Kotlin",
+  "Android",
+  "Jetpack Compose",
+  "null safety",
+  "data class",
+  "sealed class",
+  "ViewModel",
+  "ciclo de vida da Activity",
+  "rememberSaveable",
+  "corrotinas",
+  "Flow",
+  "Room",
+  "DataStore",
+  "Retrofit",
+  "permissões do Android",
+  "testes de interface",
+  "acessibilidade com TalkBack",
+  "desenvolvimento mobile"
+ ],
+ "image": "https://yucavalcante.com/frog-kt/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Broche",
+   "description": "Primeiro programa, val e var, tipos, texto, funções e saída"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Vão",
+   "description": "Null safety: valores nulos, chamada segura (?.), valor padrão (?:), condições e when"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Bandeja",
+   "description": "Listas, mapas, laços, map, filter e lambdas"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Molde",
+   "description": "Classes, data class, object, enum, sealed class e extensões"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Esmalte",
+   "description": "Jetpack Compose: funções de tela, linhas, colunas, modificadores, imagem, tema e prévia"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Toque",
+   "description": "Estado, recomposição, elevação de estado, formulários e validação"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: Giro",
+   "description": "Ciclo de vida, rotação, rememberSaveable, ViewModel e navegação"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Forno",
+   "description": "Corrotinas, suspend, escopo, cancelamento, Flow e erros"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Bolso",
+   "description": "Room, DataStore, API com Retrofit, uso sem internet e sincronização"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Lagoa",
+   "description": "Permissões, notificações, microfone e localização, bateria, privacidade e segredos"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Polimento",
+   "description": "Testes, TalkBack, idiomas, desempenho, leitura de código antigo e assinatura"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Lapela",
+   "description": "Projeto final: um aplicativo pequeno, útil e entregue"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de Kotlin e Android grátis em jogo: Jetpack Compose, ViewModel e Room · Frog.kt" data-titulo-en="Free Kotlin and Android course as a game: Jetpack Compose, ViewModel and Room · Frog.kt" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Frog<b>.kt</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#jogar"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:690/800;--cel-l:208.70%;--cel-x:-107.25%;--cel-y:-2.50%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t" data-pt="Broches esmaltados presos num pano roxo: a perereca verde de olhos vermelhos Frog, grande, sobre uma folha; em volta, um celular com recados, gotas, um nenúfar, balões de recado e estrelas" data-en="Enamel pins on purple cloth: Frog, a large green tree frog with red eyes, on a leaf; around it, a phone with messages, drops, a water lily, message balloons and stars">Broches esmaltados presos num pano roxo: a perereca verde de olhos vermelhos Frog, grande, sobre uma folha; em volta, um celular com recados, gotas, um nenúfar, balões de recado e estrelas</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="Kotlin e aplicativos Android" data-en="Kotlin and Android apps">Kotlin e aplicativos Android</span></p>
+        <h1 id="titulo" style="--letras:7">Frog<span>.kt</span></h1>
+        <p class="slogan" data-pt="Rascunhe. Toque. Guarde." data-en="Sketch it. Tap it. Keep it.">Rascunhe. Toque. Guarde.</p>
+        <p class="lead" data-pt="Na Lagoa Esmalte, cada broche guarda um recado, e metade sumiu quando a tela girou. Com a perereca Frog, você aprende Kotlin do zero e cria aplicativos Android com Jetpack Compose, ViewModel, corrotinas e Room." data-en="At Enamel Pond, every pin holds a message, and half of them vanished when the screen turned. With Frog, you learn Kotlin from scratch and build Android apps with Jetpack Compose, ViewModel, coroutines and Room.">Na Lagoa Esmalte, cada broche guarda um recado, e metade sumiu quando a tela girou. Com a perereca Frog, você aprende Kotlin do zero e cria aplicativos Android com Jetpack Compose, ViewModel, corrotinas e Room.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="#jogar"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>12</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Frog.kt é um jogo para aprender Kotlin e Android com Jetpack Compose. Você vê por dentro o que acontece quando a tela gira, a internet cai ou a pessoa nega uma permissão, e cria aplicativos que aguentam tudo isso." data-en="Frog.kt is a game to learn Kotlin and Android with Jetpack Compose. You see from the inside what happens when the screen turns, the internet drops or someone denies a permission, and you build apps that can take it all.">Frog.kt é um jogo para aprender Kotlin e Android com Jetpack Compose. Você vê por dentro o que acontece quando a tela gira, a internet cai ou a pessoa nega uma permissão, e cria aplicativos que aguentam tudo isso.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Iniciantes que querem criar aplicativos, estudantes e quem conhece Java ou Python. Não pede conhecimento anterior nem celular Android." data-en="Beginners who want to create apps, students, and people who know Java or Python. No previous knowledge and no Android phone needed.">Iniciantes que querem criar aplicativos, estudantes e quem conhece Java ou Python. Não pede conhecimento anterior nem celular Android.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Programação. Combina com Koala.app, que usa Flutter para criar para várias plataformas, e com Morpho.ux, que ensina a desenhar interfaces." data-en="Suggested track: Programming. It pairs with Koala.app, which uses Flutter to build for several platforms, and with Morpho.ux, which teaches interface design.">Trilha sugerida: Programação. Combina com Koala.app, que usa Flutter para criar para várias plataformas, e com Morpho.ux, que ensina a desenhar interfaces.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="A lagoa, em doze broches" data-en="The pond, in twelve pins">A lagoa, em doze broches</span></h2>
+      <p class="intro" data-pt="O mesmo aplicativo de recados cresce do começo ao fim do curso. Primeiro vem o metal, que é a linguagem; depois o esmalte, o forno e a lapela de quem vai usar." data-en="The same messages app grows from the start to the end of the course. First comes the metal, which is the language; then the enamel, the kiln and the lapel of whoever will wear it.">O mesmo aplicativo de recados cresce do começo ao fim do curso. Primeiro vem o metal, que é a linguagem; depois o esmalte, o forno e a lapela de quem vai usar.</p>
+      <p class="intro dica" data-pt="São 12 mundos em 4 atos. Toque num broche para ver a missão e o que você sai sabendo." data-en="12 worlds in 4 acts. Tap a pin to see its mission and what you’ll be able to do.">São 12 mundos em 4 atos. Toque num broche para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/1212;--ar-cel:390/1630">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 1212" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="1212" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1630" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1630" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 1212" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:14.39%;--y:4.62%;--cx:50.00%;--cy:3.19%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Metal" data-en="Metal">Metal</span></li><li class="ato-rot" style="--x:81.12%;--y:28.55%;--cx:50.00%;--cy:30.80%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Esmalte" data-en="Enamel">Esmalte</span></li><li class="ato-rot" style="--x:18.88%;--y:52.48%;--cx:50.00%;--cy:58.40%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Forno" data-en="Kiln">Forno</span></li><li class="ato-rot" style="--x:70.32%;--y:76.40%;--cx:50.00%;--cy:86.01%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Lapela" data-en="Lapel">Lapela</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:14.39%;--y:17.00%;--i:0;--cx:27.18%;--cy:9.45%">
+            <p class="no-ato"><span data-pt="Ato 1 · Metal" data-en="Act 1 · Metal">Ato 1 · Metal</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Broche" data-en="Pin">Broche</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:38.13%;--y:17.00%;--i:1;--cx:72.82%;--cy:9.45%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Vão" data-en="Gap">Vão</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:61.87%;--y:17.00%;--i:2;--cx:72.82%;--cy:19.88%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Bandeja" data-en="Tray">Bandeja</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:85.61%;--y:17.00%;--i:3;--cx:27.18%;--cy:19.88%">
+            
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Molde" data-en="Mold">Molde</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:81.12%;--y:40.92%;--i:4;--cx:27.18%;--cy:37.06%">
+            <p class="no-ato"><span data-pt="Ato 2 · Esmalte" data-en="Act 2 · Enamel">Ato 2 · Esmalte</span></p>
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Esmalte" data-en="Enamel">Esmalte</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:50.00%;--y:40.92%;--i:5;--cx:72.82%;--cy:37.06%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Toque" data-en="Tap">Toque</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:18.88%;--y:40.92%;--i:6;--cx:50.00%;--cy:47.48%">
+            
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="Giro" data-en="Turn">Giro</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:18.88%;--y:64.85%;--i:7;--cx:27.18%;--cy:64.66%">
+            <p class="no-ato"><span data-pt="Ato 3 · Forno" data-en="Act 3 · Kiln">Ato 3 · Forno</span></p>
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Forno" data-en="Kiln">Forno</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:50.00%;--y:64.85%;--i:8;--cx:72.82%;--cy:64.66%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Bolso" data-en="Pocket">Bolso</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:81.12%;--y:64.85%;--i:9;--cx:50.00%;--cy:75.09%">
+            
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Lagoa" data-en="Pond">Lagoa</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:70.32%;--y:88.78%;--i:10;--cx:27.18%;--cy:92.27%">
+            <p class="no-ato"><span data-pt="Ato 4 · Lapela" data-en="Act 4 · Lapel">Ato 4 · Lapela</span></p>
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Polimento" data-en="Polish">Polimento</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:29.68%;--y:88.78%;--i:11;--cx:72.82%;--cy:92.27%">
+            
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Lapela" data-en="Lapel">Lapela</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="480" height="400" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 12</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Metal" data-en="Act 1 · Metal">Ato 1 · Metal</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Broche" data-en="Pin">Broche</span></h3>
+            <p class="m-comp" data-pt="Primeiro programa, val e var, tipos, texto, funções e saída" data-en="First program, val and var, types, text, functions and output">Primeiro programa, val e var, tipos, texto, funções e saída</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Gravar o primeiro recado." data-en="Engrave the first message.">Gravar o primeiro recado.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher entre val e var, com motivo." data-en="Choose between val and var, with a reason.">Escolher entre val e var, com motivo.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Metal" data-en="Act 1 · Metal">Ato 1 · Metal</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Vão" data-en="Gap">Vão</span></h3>
+            <p class="m-comp" data-pt="Null safety: valores nulos, chamada segura (?.), valor padrão (?:), condições e when" data-en="Null safety: null values, safe calls (?.), default values (?:), conditions and when">Null safety: valores nulos, chamada segura (?.), valor padrão (?:), condições e when</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Lidar com recado sem remetente." data-en="Handle a message with no sender.">Lidar com recado sem remetente.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Evitar a quebra por ausência sem forçar com !!." data-en="Avoid crashes from missing values without forcing it with !!.">Evitar a quebra por ausência sem forçar com !!.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Metal" data-en="Act 1 · Metal">Ato 1 · Metal</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Bandeja" data-en="Tray">Bandeja</span></h3>
+            <p class="m-comp" data-pt="Listas, mapas, laços, map, filter e lambdas" data-en="Lists, maps, loops, map, filter and lambdas">Listas, mapas, laços, map, filter e lambdas</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Separar os recados por morador." data-en="Sort the messages by resident.">Separar os recados por morador.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Distinguir coleção só de leitura da que muda." data-en="Tell a read-only collection from one that changes.">Distinguir coleção só de leitura da que muda.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 1 · Metal" data-en="Act 1 · Metal">Ato 1 · Metal</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Molde" data-en="Mold">Molde</span></h3>
+            <p class="m-comp" data-pt="Classes, data class, object, enum, sealed class e extensões" data-en="Classes, data classes, object, enum, sealed classes and extensions">Classes, data class, object, enum, sealed class e extensões</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Desenhar recado, lembrete e aviso sem confundir." data-en="Shape message, reminder and notice without mixing them up.">Desenhar recado, lembrete e aviso sem confundir.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Tratar todos os casos no when, sem ramo inútil." data-en="Handle every case in when, with no useless branch.">Tratar todos os casos no when, sem ramo inútil.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Esmalte" data-en="Act 2 · Enamel">Ato 2 · Esmalte</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Esmalte" data-en="Enamel">Esmalte</span></h3>
+            <p class="m-comp" data-pt="Jetpack Compose: funções de tela, linhas, colunas, modificadores, imagem, tema e prévia" data-en="Jetpack Compose: screen functions, rows, columns, modifiers, images, themes and previews">Jetpack Compose: funções de tela, linhas, colunas, modificadores, imagem, tema e prévia</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Criar o cartão do recado." data-en="Create the message card.">Criar o cartão do recado.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Manter a tela legível com letra grande e aparelho pequeno." data-en="Keep the screen legible with large text on a small device.">Manter a tela legível com letra grande e aparelho pequeno.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Esmalte" data-en="Act 2 · Enamel">Ato 2 · Esmalte</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Toque" data-en="Tap">Toque</span></h3>
+            <p class="m-comp" data-pt="Estado, recomposição, elevação de estado, formulários e validação" data-en="State, recomposition, state hoisting, forms and validation">Estado, recomposição, elevação de estado, formulários e validação</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Fazer o contador e a lista responderem ao toque." data-en="Make the counter and the list respond to touch.">Fazer o contador e a lista responderem ao toque.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Dar um só dono a cada estado." data-en="Give each piece of state a single owner.">Dar um só dono a cada estado.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 2 · Esmalte" data-en="Act 2 · Enamel">Ato 2 · Esmalte</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="Giro" data-en="Turn">Giro</span></h3>
+            <p class="m-comp" data-pt="Ciclo de vida, rotação, rememberSaveable, ViewModel e navegação" data-en="Life cycle, rotation, rememberSaveable, ViewModel and navigation">Ciclo de vida, rotação, rememberSaveable, ViewModel e navegação</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Impedir que o recado suma quando a tela gira." data-en="Stop the message from vanishing when the screen turns.">Impedir que o recado suma quando a tela gira.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Guardar cada informação na camada certa." data-en="Keep each piece of information in the right layer.">Guardar cada informação na camada certa.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Forno" data-en="Act 3 · Kiln">Ato 3 · Forno</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Forno" data-en="Kiln">Forno</span></h3>
+            <p class="m-comp" data-pt="Corrotinas, suspend, escopo, cancelamento, Flow e erros" data-en="Coroutines, suspend, scope, cancellation, Flow and errors">Corrotinas, suspend, escopo, cancelamento, Flow e erros</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Carregar a previsão de chuva sem travar." data-en="Load the rain forecast without freezing.">Carregar a previsão de chuva sem travar.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Mostrar carregando, pronto e erro, e cancelar ao sair." data-en="Show loading, ready and error, and cancel on exit.">Mostrar carregando, pronto e erro, e cancelar ao sair.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Forno" data-en="Act 3 · Kiln">Ato 3 · Forno</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Bolso" data-en="Pocket">Bolso</span></h3>
+            <p class="m-comp" data-pt="Room, DataStore, API com Retrofit, uso sem internet e sincronização" data-en="Room, DataStore, APIs with Retrofit, offline use and syncing">Room, DataStore, API com Retrofit, uso sem internet e sincronização</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Usar o caderno no meio da mata." data-en="Use the notebook deep in the forest.">Usar o caderno no meio da mata.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Preservar os dados e resolver conflito com regra clara." data-en="Keep the data and solve conflicts with a clear rule.">Preservar os dados e resolver conflito com regra clara.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 3 · Forno" data-en="Act 3 · Kiln">Ato 3 · Forno</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Lagoa" data-en="Pond">Lagoa</span></h3>
+            <p class="m-comp" data-pt="Permissões, notificações, microfone e localização, bateria, privacidade e segredos" data-en="Permissions, notifications, microphone and location, battery, privacy and secrets">Permissões, notificações, microfone e localização, bateria, privacidade e segredos</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Registrar o som de uma perereca sem pedir acesso demais." data-en="Record a tree frog’s call without asking for too much access.">Registrar o som de uma perereca sem pedir acesso demais.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Pedir permissão na hora certa e respeitar a recusa." data-en="Ask for permission at the right time and respect a refusal.">Pedir permissão na hora certa e respeitar a recusa.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 4 · Lapela" data-en="Act 4 · Lapel">Ato 4 · Lapela</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Polimento" data-en="Polish">Polimento</span></h3>
+            <p class="m-comp" data-pt="Testes, TalkBack, idiomas, desempenho, leitura de código antigo e assinatura" data-en="Tests, TalkBack, languages, performance, reading legacy code and signing">Testes, TalkBack, idiomas, desempenho, leitura de código antigo e assinatura</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Preparar o aplicativo para a Dona Garça-Real." data-en="Get the app ready for Dona Garça-Real.">Preparar o aplicativo para a Dona Garça-Real.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Concluir a tarefa com leitor de tela e proteger a regra com teste." data-en="Complete the task with a screen reader and protect the rule with a test.">Concluir a tarefa com leitor de tela e proteger a regra com teste.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Lapela" data-en="Act 4 · Lapel">Ato 4 · Lapela</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Lapela" data-en="Lapel">Lapela</span></h3>
+            <p class="m-comp" data-pt="Projeto final: um aplicativo pequeno, útil e entregue" data-en="Final project: a small, useful, delivered app">Projeto final: um aplicativo pequeno, útil e entregue</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Prender o broche que alguém vai usar todo dia." data-en="Pin on the brooch someone will wear every day.">Prender o broche que alguém vai usar todo dia.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Entregar um aplicativo que resiste a girar, sair, negar e desconectar." data-en="Deliver an app that survives turning, leaving, denying and disconnecting.">Entregar um aplicativo que resiste a girar, sair, negar e desconectar.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Usar" data-en="Use">Usar</b><span data-pt="O aplicativo como está hoje." data-en="The app as it is today.">O aplicativo como está hoje.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="O que acontece ao tocar, girar ou sair." data-en="What happens on tap, turn or exit.">O que acontece ao tocar, girar ou sair.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Escrever" data-en="Write">Escrever</b><span data-pt="Uma parte pequena em Kotlin." data-en="One small part in Kotlin.">Uma parte pequena em Kotlin.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Conferir" data-en="Check">Conferir</b><span data-pt="No quadro que mostra onde cada dado está guardado." data-en="On the board that shows where each piece of data is kept.">No quadro que mostra onde cada dado está guardado.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Maltratar" data-en="Torture">Maltratar</b><span data-pt="Girar, negar e desconectar até algo quebrar." data-en="Turn, deny and disconnect until something breaks.">Girar, negar e desconectar até algo quebrar.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="O recado e o giro" data-en="The message and the turn">O recado e o giro</h3>
+          <p class="pg-convite" data-pt="Dona Garça-Real escreve um recado e gira o celular. Preveja o que acontece e conserte o código." data-en="Dona Garça-Real writes a message and turns her phone. Predict what happens and fix the code.">Dona Garça-Real escreve um recado e gira o celular. Preveja o que acontece e conserte o código.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="480" height="400" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Boa! Olhe o celular." data-certo-en="Nice! Look at the phone." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: o recado ficou no lugar." data-acabou-en="Done: the message stayed put."><p data-fala><span data-pt="E se a pessoa girar o celular no meio?" data-en="What if the person turns the phone halfway?">E se a pessoa girar o celular no meio?</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="O celular da Dona Garça-Real" data-en="Dona Garça-Real’s phone">O celular da Dona Garça-Real</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O celular, antes do giro" data-en="The phone, before the turn" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O celular, antes do giro</text><rect x="14" y="52" width="140" height="176" rx="12" fill="#241a30" /><rect x="22" y="64" width="124" height="152" rx="4" fill="#fff" /><text x="32" y="86" data-pt="Novo recado" data-en="New message" text-anchor="start" font-family="inherit" font-weight="700" font-size="14" fill="#241a30" >Novo recado</text><rect x="30" y="94" width="108" height="58" rx="4" fill="#fbf1dc" stroke="#274f94" stroke-width="2.4"/><text x="36" y="116" data-pt="Levar o remédio" data-en="Take the medicine" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >Levar o remédio</text><text x="36" y="136" data-pt="às 8h" data-en="at 8" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >às 8h</text><path d="M158 138a21 21 0 0 1 38 -8" fill="none" stroke="#a81c2a" stroke-width="4" stroke-linecap="round"/><path d="M200 118l-2 16l-14 -7Z" fill="#a81c2a"/><rect x="208" y="70" width="138" height="124" rx="12" fill="#fff" stroke="#241a30" stroke-width="3" stroke-dasharray="8 7"/><text x="277" y="152" data-pt="?" data-en="?" text-anchor="middle" font-family="inherit" font-weight="700" font-size="54" fill="#a81c2a" >?</text><text x="85" y="252" data-pt="antes" data-en="before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >antes</text><text x="270" y="218" data-pt="depois do giro" data-en="after the turn" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >depois do giro</text><text x="20" y="284" data-pt="remember { mutableStateOf(&quot;&quot;) }" data-en="remember { mutableStateOf(&quot;&quot;) }" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.2" fill="#274f94" >remember { mutableStateOf(&quot;&quot;) }</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O rascunho sumiu" data-en="The draft is gone" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O rascunho sumiu</text><rect x="14" y="52" width="140" height="176" rx="12" fill="#241a30" /><rect x="22" y="64" width="124" height="152" rx="4" fill="#fff" /><text x="32" y="86" data-pt="Novo recado" data-en="New message" text-anchor="start" font-family="inherit" font-weight="700" font-size="14" fill="#241a30" >Novo recado</text><rect x="30" y="94" width="108" height="58" rx="4" fill="#fbf1dc" stroke="#274f94" stroke-width="2.4"/><text x="36" y="116" data-pt="Levar o remédio" data-en="Take the medicine" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >Levar o remédio</text><text x="36" y="136" data-pt="às 8h" data-en="at 8" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >às 8h</text><path d="M158 138a21 21 0 0 1 38 -8" fill="none" stroke="#a81c2a" stroke-width="4" stroke-linecap="round"/><path d="M200 118l-2 16l-14 -7Z" fill="#a81c2a"/><rect x="206" y="70" width="142" height="124" rx="12" fill="#241a30" /><rect x="214" y="82" width="126" height="100" rx="4" fill="#fff" /><text x="224" y="104" data-pt="Novo recado" data-en="New message" text-anchor="start" font-family="inherit" font-weight="700" font-size="14" fill="#241a30" >Novo recado</text><rect x="222" y="112" width="110" height="58" rx="4" fill="#fbf1dc" stroke="#a81c2a" stroke-width="2.4"/><text x="228" y="134" data-pt="(vazio)" data-en="(empty)" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >(vazio)</text><text x="85" y="252" data-pt="antes" data-en="before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >antes</text><text x="270" y="218" data-pt="depois do giro" data-en="after the turn" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >depois do giro</text><text x="20" y="284" data-pt="Ela só girou o aparelho." data-en="She only turned the phone." text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#a81c2a" >Ela só girou o aparelho.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O campo guarda o que foi digitado com remember. A Dona Garça-Real escreveu “Levar o remédio às 8h” e vai virar o celular." data-en="The field keeps what was typed with remember. Dona Garça-Real wrote “Take the medicine at 8” and is about to turn the phone.">O campo guarda o que foi digitado com remember. A Dona Garça-Real escreveu “Levar o remédio às 8h” e vai virar o celular.</p><p class="pg-depois" data-pt="O campo voltou vazio. Ela não apagou nada: só girou o aparelho." data-en="The field came back empty. She didn’t delete anything: she only turned the phone.">O campo voltou vazio. Ela não apagou nada: só girou o aparelho.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="O que aparece no campo depois do giro?" data-en="What shows in the field after the turn?">O que aparece no campo depois do giro?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="É o que ela esperava. Mas remember tem um limite, que aparece no giro." data-diz-en="That’s what she expected. But remember has a limit, and it shows when the phone turns."><span data-pt="O texto inteiro" data-en="The whole text">O texto inteiro</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="É o que ela esperava. Mas remember tem um limite, que aparece no giro." data-en="That’s what she expected. But remember has a limit, and it shows when the phone turns.">É o que ela esperava. Mas remember tem um limite, que aparece no giro.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. O que remember guardava foi embora com a tela." data-diz-en="That’s it. What remember was keeping went away with the screen."><span data-pt="Nada: o campo fica vazio" data-en="Nothing: the field is empty">Nada: o campo fica vazio</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. O que remember guardava foi embora com a tela." data-en="That’s it. What remember was keeping went away with the screen.">Isso. O que remember guardava foi embora com a tela.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="O texto é guardado inteiro ou não é guardado. Ele não se parte no giro." data-diz-en="The text is kept whole or not at all. It doesn’t split on the turn."><span data-pt="Só o começo do texto" data-en="Only the start of the text">Só o começo do texto</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="O texto é guardado inteiro ou não é guardado. Ele não se parte no giro." data-en="The text is kept whole or not at all. It doesn’t split on the turn.">O texto é guardado inteiro ou não é guardado. Ele não se parte no giro.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="O celular da Dona Garça-Real" data-en="Dona Garça-Real’s phone">O celular da Dona Garça-Real</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O que já se sabe" data-en="What we know so far" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O que já se sabe</text><rect x="20" y="58" width="320" height="50" rx="6" fill="#fff" stroke="#1c6b35" stroke-width="2.4"/><text x="34" y="89" data-pt="Digitar mais uma letra" data-en="Type one more letter" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#241a30" >Digitar mais uma letra</text><text x="326" y="89" data-pt="texto fica" data-en="text stays" text-anchor="end" font-family="inherit" font-weight="700" font-size="15.5" fill="#1c6b35" >texto fica</text><rect x="20" y="118" width="320" height="50" rx="6" fill="#fff" stroke="#1c6b35" stroke-width="2.4"/><text x="34" y="149" data-pt="A tela se redesenhar" data-en="The screen redraws" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#241a30" >A tela se redesenhar</text><text x="326" y="149" data-pt="texto fica" data-en="text stays" text-anchor="end" font-family="inherit" font-weight="700" font-size="15.5" fill="#1c6b35" >texto fica</text><rect x="20" y="178" width="320" height="50" rx="6" fill="#fff" stroke="#a81c2a" stroke-width="2.4"/><text x="34" y="209" data-pt="Girar o celular" data-en="Turn the phone" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#241a30" >Girar o celular</text><text x="326" y="209" data-pt="texto some" data-en="text vanishes" text-anchor="end" font-family="inherit" font-weight="700" font-size="15.5" fill="#a81c2a" >texto some</text><text x="20" y="268" data-pt="O que o giro tem de diferente?" data-en="What is different about the turn?" text-anchor="start" font-family="inherit" font-weight="400" font-size="15.5" fill="#241a30" >O que o giro tem de diferente?</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O que o giro faz" data-en="What the turn does" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O que o giro faz</text><rect x="20" y="64" width="92" height="76" rx="8" fill="#fff" stroke="#274f94" stroke-width="3" /><text x="66" y="98" data-pt="Tela 1" data-en="Screen 1" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >Tela 1</text><text x="66" y="120" data-pt="com texto" data-en="with text" text-anchor="middle" font-family="inherit" font-weight="700" font-size="14.5" fill="#274f94" >com texto</text><rect x="134" y="64" width="92" height="76" rx="8" fill="#fbf1dc" stroke="#a81c2a" stroke-width="3" stroke-dasharray="7 6"/><text x="180" y="98" data-pt="Tela 1" data-en="Screen 1" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >Tela 1</text><text x="180" y="120" data-pt="destruída" data-en="destroyed" text-anchor="middle" font-family="inherit" font-weight="700" font-size="14.5" fill="#a81c2a" >destruída</text><rect x="248" y="64" width="92" height="76" rx="8" fill="#fff" stroke="#a81c2a" stroke-width="3" /><text x="294" y="98" data-pt="Tela 2" data-en="Screen 2" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >Tela 2</text><text x="294" y="120" data-pt="vazia" data-en="empty" text-anchor="middle" font-family="inherit" font-weight="700" font-size="14.5" fill="#a81c2a" >vazia</text><path d="M116 102h12m-6 -6l7 6l-7 6" fill="none" stroke="#241a30" stroke-width="3"/><path d="M230 102h12m-6 -6l7 6l-7 6" fill="none" stroke="#241a30" stroke-width="3"/><text x="20" y="184" data-pt="remember" data-en="remember" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="15" fill="#274f94" >remember</text><text x="20" y="208" data-pt="vale só enquanto a tela existe." data-en="lasts only while the screen exists." text-anchor="start" font-family="inherit" font-weight="400" font-size="16" fill="#241a30" >vale só enquanto a tela existe.</text><text x="20" y="250" data-pt="A tela 2 começa do zero." data-en="Screen 2 starts from scratch." text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#241a30" >A tela 2 começa do zero.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O nome é remember, “lembrar”, e mesmo assim ele esqueceu. Antes do giro, a cada letra digitada, o texto continuava lá." data-en="It’s called remember, and still it forgot. Before the turn, with each letter typed, the text was still there.">O nome é remember, “lembrar”, e mesmo assim ele esqueceu. Antes do giro, a cada letra digitada, o texto continuava lá.</p><p class="pg-depois" data-pt="remember vale enquanto a tela é a mesma, mesmo que ela seja redesenhada muitas vezes. No giro, o Android fecha a tela e cria outra." data-en="remember lasts while the screen is the same, even if it is redrawn many times. On a turn, Android closes the screen and creates another.">remember vale enquanto a tela é a mesma, mesmo que ela seja redesenhada muitas vezes. No giro, o Android fecha a tela e cria outra.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="Por que o texto sumiu?" data-en="Why did the text vanish?">Por que o texto sumiu?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. É o comportamento padrão do Android ao girar." data-diz-en="That’s it. It is Android’s default behavior on rotation."><span data-pt="A tela foi destruída e criada de novo" data-en="The screen was destroyed and created again">A tela foi destruída e criada de novo</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. É o comportamento padrão do Android ao girar." data-en="That’s it. It is Android’s default behavior on rotation.">Isso. É o comportamento padrão do Android ao girar.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Num celular novo acontece igual. Experimente pensar no que o giro faz com a tela." data-diz-en="It happens on a new phone too. Think about what the turn does to the screen."><span data-pt="O celular dela é antigo" data-en="Her phone is old">O celular dela é antigo</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Num celular novo acontece igual. Experimente pensar no que o giro faz com a tela." data-en="It happens on a new phone too. Think about what the turn does to the screen.">Num celular novo acontece igual. Experimente pensar no que o giro faz com a tela.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Ela ainda estava escrevendo. Um rascunho não deveria sumir por causa de um giro." data-diz-en="She was still writing. A draft shouldn’t vanish because of a turn."><span data-pt="Ela não apertou Salvar" data-en="She didn’t press Save">Ela não apertou Salvar</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Ela ainda estava escrevendo. Um rascunho não deveria sumir por causa de um giro." data-en="She was still writing. A draft shouldn’t vanish because of a turn.">Ela ainda estava escrevendo. Um rascunho não deveria sumir por causa de um giro.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="O celular da Dona Garça-Real" data-en="Dona Garça-Real’s phone">O celular da Dona Garça-Real</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O código da tela, em Kotlin" data-en="The screen’s code, in Kotlin" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O código da tela, em Kotlin</text><text x="18" y="64" data-pt="@Composable" data-en="@Composable" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">@Composable</text><text x="18" y="87" data-pt="fun NovoRecado() {" data-en="fun NewMessage() {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">fun NovoRecado() {</text><text x="18" y="110" data-pt="    var texto by remember {" data-en="    var text by remember {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13" fill="#241a30" xml:space="preserve">    var texto by remember {</text><text x="18" y="133" data-pt="        mutableStateOf(&quot;&quot;)" data-en="        mutableStateOf(&quot;&quot;)" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">        mutableStateOf(&quot;&quot;)</text><text x="18" y="156" data-pt="    }" data-en="    }" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">    }</text><text x="18" y="179" data-pt="    TextField(" data-en="    TextField(" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">    TextField(</text><text x="18" y="202" data-pt="        value = texto," data-en="        value = text," text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">        value = texto,</text><text x="18" y="225" data-pt="        onValueChange = { texto = it }" data-en="        onValueChange = { text = it }" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">        onValueChange = { texto = it }</text><text x="18" y="248" data-pt="    )" data-en="    )" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">    )</text><text x="18" y="271" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="400" font-size="13" fill="#241a30" xml:space="preserve">}</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fffaf0"/><text x="20" y="34" data-pt="O recado continua lá" data-en="The message is still there" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#241a30" >O recado continua lá</text><rect x="14" y="52" width="140" height="176" rx="12" fill="#241a30" /><rect x="22" y="64" width="124" height="152" rx="4" fill="#fff" /><text x="32" y="86" data-pt="Novo recado" data-en="New message" text-anchor="start" font-family="inherit" font-weight="700" font-size="14" fill="#241a30" >Novo recado</text><rect x="30" y="94" width="108" height="58" rx="4" fill="#fbf1dc" stroke="#274f94" stroke-width="2.4"/><text x="36" y="116" data-pt="Levar o remédio" data-en="Take the medicine" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >Levar o remédio</text><text x="36" y="136" data-pt="às 8h" data-en="at 8" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >às 8h</text><path d="M158 138a21 21 0 0 1 38 -8" fill="none" stroke="#a81c2a" stroke-width="4" stroke-linecap="round"/><path d="M200 118l-2 16l-14 -7Z" fill="#a81c2a"/><rect x="206" y="70" width="142" height="124" rx="12" fill="#241a30" /><rect x="214" y="82" width="126" height="100" rx="4" fill="#fff" /><text x="224" y="104" data-pt="Novo recado" data-en="New message" text-anchor="start" font-family="inherit" font-weight="700" font-size="14" fill="#241a30" >Novo recado</text><rect x="222" y="112" width="110" height="58" rx="4" fill="#fbf1dc" stroke="#1c6b35" stroke-width="2.4"/><text x="228" y="134" data-pt="Levar o remédio" data-en="Take the medicine" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >Levar o remédio</text><text x="228" y="154" data-pt="às 8h" data-en="at 8" text-anchor="start" font-family="inherit" font-weight="400" font-size="11.4" fill="#241a30" >às 8h</text><text x="85" y="252" data-pt="antes" data-en="before" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >antes</text><text x="270" y="218" data-pt="depois do giro" data-en="after the turn" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#241a30" >depois do giro</text><text x="20" y="284" data-pt="rememberSaveable guardou o texto." data-en="rememberSaveable kept the text." text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#1c6b35" >rememberSaveable guardou o texto.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Falta escolher o conserto. Ela precisa continuar girando o celular para enxergar melhor. Uma pista: saveable, em inglês, quer dizer “que pode ser salvo”." data-en="Now choose the fix. She needs to keep turning the phone to see better. A hint: saveable means “it can be saved and restored”.">Falta escolher o conserto. Ela precisa continuar girando o celular para enxergar melhor. Uma pista: saveable, em inglês, quer dizer “que pode ser salvo”.</p><p class="pg-depois" data-pt="Com rememberSaveable, o texto é guardado antes de a tela fechar e volta na tela nova. Para durar até amanhã, o rascunho iria para o aparelho." data-en="With rememberSaveable, the text is kept before the screen closes and comes back on the new one. To last until tomorrow, the draft would go to the device’s storage.">Com rememberSaveable, o texto é guardado antes de a tela fechar e volta na tela nova. Para durar até amanhã, o rascunho iria para o aparelho.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Qual mudança resolve?" data-en="Which change fixes it?">Qual mudança resolve?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Esconderia o problema e atrapalharia justamente quem precisa girar." data-diz-en="It would hide the problem and get in the way of the very person who needs to turn it."><span data-pt="Impedir a tela de girar" data-en="Stop the screen from turning">Impedir a tela de girar</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Esconderia o problema e atrapalharia justamente quem precisa girar." data-en="It would hide the problem and get in the way of the very person who needs to turn it.">Esconderia o problema e atrapalharia justamente quem precisa girar.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Aí o texto voltaria a ser vazio a cada redesenho: nem digitar funcionaria." data-diz-en="Then the text would go back to empty on every redraw: not even typing would work."><span data-pt="Tirar o remember" data-en="Remove remember">Tirar o remember</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Aí o texto voltaria a ser vazio a cada redesenho: nem digitar funcionaria." data-en="Then the text would go back to empty on every redraw: not even typing would work.">Aí o texto voltaria a ser vazio a cada redesenho: nem digitar funcionaria.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Ele guarda o valor e o devolve quando a tela é recriada." data-diz-en="That’s it. It keeps the value and gives it back when the screen is recreated."><span data-pt="Trocar remember por rememberSaveable" data-en="Swap remember for rememberSaveable">Trocar remember por rememberSaveable</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Ele guarda o valor e o devolve quando a tela é recriada." data-en="That’s it. It keeps the value and gives it back when the screen is recreated.">Isso. Ele guarda o valor e o devolve quando a tela é recriada.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-garca.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Recado salvo" data-en="Message saved">Recado salvo</h4>
+            <p data-pt="Você previu, achou o motivo e trocou uma palavra. No jogo, você ainda prova com um teste e decide o que deve durar até amanhã." data-en="You predicted, found the reason and changed one word. In the game, you also prove it with a test and decide what should last until tomorrow.">Você previu, achou o motivo e trocou uma palavra. No jogo, você ainda prova com um teste e decide o que deve durar até amanhã.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="A Dona Garça-Real escreve um recado comprido, vira o celular para enxergar melhor, e o texto desaparece." data-en="Dona Garça-Real writes a long message, turns the phone to see it better, and the text disappears.">A Dona Garça-Real escreve um recado comprido, vira o celular para enxergar melhor, e o texto desaparece.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você prevê o que sobra depois do giro, repete o caso no aparelho simulado, descarta a explicação fácil e troca uma palavra no código." data-en="You predict what is left after the turn, repeat it on the simulated phone, rule out the easy explanation and change one word in the code.">Você prevê o que sobra depois do giro, repete o caso no aparelho simulado, descarta a explicação fácil e troca uma palavra no código.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="O texto sobrevive à rotação, um teste comprova, e você diz para que serve cada lugar de guardar: a tela, a memória do aplicativo e o aparelho." data-en="The text survives the rotation, a test proves it, and you say what each place to keep data is for: the screen, the app’s memory and the device.">O texto sobrevive à rotação, um teste comprova, e você diz para que serve cada lugar de guardar: a tela, a memória do aplicativo e o aparelho.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="E se um recado novo entrar na lista e não aparecer? Trocar remember por rememberSaveable não ajuda: a lista é comum e muda por dentro, sem avisar a tela. Ela precisa ser um estado que o Compose observa." data-en="What if a new message enters the list and doesn’t show up? Swapping remember for rememberSaveable won’t help: it is a plain list that changes inside without telling the screen. It needs to be state that Compose observes.">E se um recado novo entrar na lista e não aparecer? Trocar remember por rememberSaveable não ajuda: a lista é comum e muda por dentro, sem avisar a tela. Ela precisa ser um estado que o Compose observa.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem mora na lagoa" data-en="Who lives in the pond">Quem mora na lagoa</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#a81c2a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-frog.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Frog</h3><p class="p-papel" data-pt="Guia · perereca⁠-⁠de⁠-⁠olhos⁠-⁠vermelhos" data-en="Guide · red⁠-⁠eyed tree frog">Guia · perereca⁠-⁠de⁠-⁠olhos⁠-⁠vermelhos</p><p class="p-desc" data-pt="Dorme colada à folha e acorda de repente, como um aplicativo que volta do fundo. Pergunta: e se a pessoa sair no meio?" data-en="Sleeps stuck to a leaf and wakes up suddenly, like an app coming back from the background. Asks: what if the person leaves halfway?">Dorme colada à folha e acorda de repente, como um aplicativo que volta do fundo. Pergunta: e se a pessoa sair no meio?</p>
+        </li><li class="revela" style="--c:#a81c2a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-garca.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Dona Garça-Real</h3><p class="p-papel" data-pt="Primeira a testar · garça⁠-⁠real" data-en="First to test · capped heron">Primeira a testar · garça⁠-⁠real</p><p class="p-desc" data-pt="Tem celular antigo, usa letra grande e não tem muita paciência. Se funcionar para ela, funciona." data-en="She has an old phone, uses large text and doesn’t have much patience. If it works for her, it works.">Tem celular antigo, usa letra grande e não tem muita paciência. Se funcionar para ela, funciona.</p>
+        </li><li class="revela" style="--c:#a81c2a">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-pitu.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Pitu</h3><p class="p-papel" data-pt="Cheio de ideias · pitu, camarão de rio" data-en="Full of ideas · pitu, a river shrimp">Cheio de ideias · pitu, camarão de rio</p><p class="p-desc" data-pt="Quer pôr tudo na primeira tela. Ajuda a ver o que pode esperar e o que nem precisava existir." data-en="Wants to fit everything on the first screen. Pitu helps you see what can wait and what never needed to exist.">Quer pôr tudo na primeira tela. Ajuda a ver o que pode esperar e o que nem precisava existir.</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="O broche de todo dia" data-en="The everyday pin">O broche de todo dia</span></h2>
+        <p data-pt="Você cria um aplicativo pequeno para uma pessoa ou um grupo: pelo menos duas telas, dados guardados no aparelho, uma tarefa assíncrona, uso sem internet, testes e uma revisão de acessibilidade. No meio, quem pediu muda uma regra. O resultado sai como projeto Android comum, e quem não tem computador conclui na versão simulada, com a mesma nota." data-en="You create a small app for a person or a group: at least two screens, data stored on the device, one asynchronous task, offline use, tests and an accessibility review. Halfway through, whoever asked for it changes a rule. The result is exported as a regular Android project, and anyone without a computer finishes in the simulated version, for the same grade.">Você cria um aplicativo pequeno para uma pessoa ou um grupo: pelo menos duas telas, dados guardados no aparelho, uma tarefa assíncrona, uso sem internet, testes e uma revisão de acessibilidade. No meio, quem pediu muda uma regra. O resultado sai como projeto Android comum, e quem não tem computador conclui na versão simulada, com a mesma nota.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:30"><b data-pt="Kotlin" data-en="Kotlin">Kotlin</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Tipos, nulos e organização." data-en="Types, nulls and organization.">Tipos, nulos e organização.</span></li><li class="revela" style="--peso:30"><b data-pt="Estado" data-en="State">Estado</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Ciclo de vida e dados no lugar certo." data-en="Life cycle and data in the right place.">Ciclo de vida e dados no lugar certo.</span></li><li class="revela" style="--peso:25"><b data-pt="Testes" data-en="Tests">Testes</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="Falhas tratadas e acessibilidade." data-en="Handled failures and accessibility.">Falhas tratadas e acessibilidade.</span></li><li class="revela" style="--peso:15"><b data-pt="Utilidade" data-en="Usefulness">Utilidade</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Privacidade e explicação das escolhas." data-en="Privacy and explained choices.">Privacidade e explicação das escolhas.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre." data-en="Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate.">Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 4, com a linguagem Kotlin, se os testes do compilador no navegador derem certo." data-en="The first slice brings worlds 1 to 4, with the Kotlin language, if the tests of the compiler in the browser work out.">O primeiro recorte traz os mundos 1 a 4, com a linguagem Kotlin, se os testes do compilador no navegador derem certo.</p>
+        <ul class="chips"><li><span data-pt="Broche" data-en="Pin">Broche</span></li><li><span data-pt="Vão" data-en="Gap">Vão</span></li><li><span data-pt="Bandeja" data-en="Tray">Bandeja</span></li><li><span data-pt="Molde" data-en="Mold">Molde</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="E se a pessoa sair no meio?" data-en="What if the person leaves halfway?">E se a pessoa sair no meio?</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="O metal vem antes da cor" data-en="Metal comes before color">O metal vem antes da cor</b><span data-pt="O filete do broche é o tipo; o esmalte é o valor, que só cabe onde há espaço. Um espaço vazio é o null, e você cuida dele antes do forno." data-en="The pin’s metal line is the type; the enamel is the value, which only fits where there is room. An empty space is null, and you take care of it before the kiln.">O filete do broche é o tipo; o esmalte é o valor, que só cabe onde há espaço. Um espaço vazio é o null, e você cuida dele antes do forno.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="Maltratar faz parte" data-en="Torture is part of it">Maltratar faz parte</b><span data-pt="Girar, sair, negar e desconectar são missões, e não surpresas." data-en="Turning, leaving, denying and disconnecting are missions, not surprises.">Girar, sair, negar e desconectar são missões, e não surpresas.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="Pedir só o necessário" data-en="Ask only for what you need">Pedir só o necessário</b><span data-pt="Permissão se pede na hora certa, e a recusa é respeitada." data-en="Permission is asked at the right time, and a refusal is respected.">Permissão se pede na hora certa, e a recusa é respeitada.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Funciona com letra grande" data-en="Works with large text">Funciona com letra grande</b><span data-pt="Toda tela é conferida com letra grande, leitor de tela e aparelho pequeno." data-en="Every screen is checked with large text, a screen reader and a small device.">Toda tela é conferida com letra grande, leitor de tela e aparelho pequeno.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Koala.app já está no ar e é gratuito: crie aplicativos com Flutter e Dart, direto no navegador." data-en="Koala.app is already live and free: build apps with Flutter and Dart, right in the browser.">O Koala.app já está no ar e é gratuito: crie aplicativos com Flutter e Dart, direto no navegador.</p></div>
+        <a class="btn primario" href="/koala-app/"><span data-pt="Jogar o Koala.app" data-en="Play Koala.app">Jogar o Koala.app</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V48 H1440 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="480" height="400" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Frog<b>.kt</b></span></a></p>
+    <p data-pt="Frog.kt é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Frog.kt is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Frog.kt é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="Kotlin e Android são marcas de seus donos; este é um projeto independente. A perereca-de-olhos-vermelhos vive do México ao norte da América do Sul. Não pegue anfíbios na natureza: a pele deles é muito sensível." data-en="Kotlin and Android are trademarks of their owners; this is an independent project. The red-eyed tree frog lives from Mexico to northern South America. Don’t handle wild amphibians: their skin is very sensitive.">Kotlin e Android são marcas de seus donos; este é um projeto independente. A perereca-de-olhos-vermelhos vive do México ao norte da América do Sul. Não pegue anfíbios na natureza: a pele deles é muito sensível.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>

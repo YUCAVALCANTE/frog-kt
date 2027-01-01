@@ -1,0 +1,795 @@
+{
+ "slug": "frog-kt",
+ "nome": "Frog.kt",
+ "base": "Frog",
+ "sufixo": ".kt",
+ "slogan": "Sketch it. Tap it. Keep it.",
+ "slogan_par": {
+  "pt": "Rascunhe. Toque. Guarde.",
+  "en": "Sketch it. Tap it. Keep it."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#fbf1dc"
+ },
+ "nivel": "Iniciante",
+ "fontes": {
+  "google": "family=Grandstander:wght@700;800&family=Nunito+Sans:wght@400;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender Kotlin e Android: Jetpack Compose, ViewModel, corrotinas e Room.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de Kotlin e Android grátis em jogo: Jetpack Compose, ViewModel e Room · Frog.kt",
+   "en": "Free Kotlin and Android course as a game: Jetpack Compose, ViewModel and Room · Frog.kt"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender Kotlin do zero e criar aplicativos Android com Jetpack Compose: null safety, ViewModel, corrotinas, Flow, Room, permissões e testes. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn Kotlin from scratch and build Android apps with Jetpack Compose: null safety, ViewModel, coroutines, Flow, Room, permissions and tests. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "Kotlin",
+   "Android",
+   "Jetpack Compose",
+   "null safety",
+   "data class",
+   "sealed class",
+   "ViewModel",
+   "ciclo de vida da Activity",
+   "rememberSaveable",
+   "corrotinas",
+   "Flow",
+   "Room",
+   "DataStore",
+   "Retrofit",
+   "permissões do Android",
+   "testes de interface",
+   "acessibilidade com TalkBack",
+   "desenvolvimento mobile"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "Kotlin e aplicativos Android",
+   "en": "Kotlin and Android apps"
+  },
+  "lead": {
+   "pt": "Na Lagoa Esmalte, cada broche guarda um recado, e metade sumiu quando a tela girou. Com a perereca Frog, você aprende Kotlin do zero e cria aplicativos Android com Jetpack Compose, ViewModel, corrotinas e Room.",
+   "en": "At Enamel Pond, every pin holds a message, and half of them vanished when the screen turned. With Frog, you learn Kotlin from scratch and build Android apps with Jetpack Compose, ViewModel, coroutines and Room."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Frog.kt é um jogo para aprender Kotlin e Android com Jetpack Compose. Você vê por dentro o que acontece quando a tela gira, a internet cai ou a pessoa nega uma permissão, e cria aplicativos que aguentam tudo isso.",
+   "en": "Frog.kt is a game to learn Kotlin and Android with Jetpack Compose. You see from the inside what happens when the screen turns, the internet drops or someone denies a permission, and you build apps that can take it all."
+  },
+  "publico": {
+   "pt": "Iniciantes que querem criar aplicativos, estudantes e quem conhece Java ou Python. Não pede conhecimento anterior nem celular Android.",
+   "en": "Beginners who want to create apps, students, and people who know Java or Python. No previous knowledge and no Android phone needed."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Programação. Combina com Koala.app, que usa Flutter para criar para várias plataformas, e com Morpho.ux, que ensina a desenhar interfaces.",
+   "en": "Suggested track: Programming. It pairs with Koala.app, which uses Flutter to build for several platforms, and with Morpho.ux, which teaches interface design."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "A lagoa, em doze broches",
+   "en": "The pond, in twelve pins"
+  },
+  "texto": {
+   "pt": "O mesmo aplicativo de recados cresce do começo ao fim do curso. Primeiro vem o metal, que é a linguagem; depois o esmalte, o forno e a lapela de quem vai usar.",
+   "en": "The same messages app grows from the start to the end of the course. First comes the metal, which is the language; then the enamel, the kiln and the lapel of whoever will wear it."
+  },
+  "toque": {
+   "pt": "Toque num broche",
+   "en": "Tap a pin"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Usar",
+    "en": "Use"
+   },
+   "desc": {
+    "pt": "O aplicativo como está hoje.",
+    "en": "The app as it is today."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "O que acontece ao tocar, girar ou sair.",
+    "en": "What happens on tap, turn or exit."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Escrever",
+    "en": "Write"
+   },
+   "desc": {
+    "pt": "Uma parte pequena em Kotlin.",
+    "en": "One small part in Kotlin."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Conferir",
+    "en": "Check"
+   },
+   "desc": {
+    "pt": "No quadro que mostra onde cada dado está guardado.",
+    "en": "On the board that shows where each piece of data is kept."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Maltratar",
+    "en": "Torture"
+   },
+   "desc": {
+    "pt": "Girar, negar e desconectar até algo quebrar.",
+    "en": "Turn, deny and disconnect until something breaks."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "O recado e o giro",
+   "en": "The message and the turn"
+  },
+  "cena": {
+   "pt": "A Dona Garça-Real escreve um recado comprido, vira o celular para enxergar melhor, e o texto desaparece.",
+   "en": "Dona Garça-Real writes a long message, turns the phone to see it better, and the text disappears."
+  },
+  "acao": {
+   "pt": "Você prevê o que sobra depois do giro, repete o caso no aparelho simulado, descarta a explicação fácil e troca uma palavra no código.",
+   "en": "You predict what is left after the turn, repeat it on the simulated phone, rule out the easy explanation and change one word in the code."
+  },
+  "criterio": {
+   "pt": "O texto sobrevive à rotação, um teste comprova, e você diz para que serve cada lugar de guardar: a tela, a memória do aplicativo e o aparelho.",
+   "en": "The text survives the rotation, a test proves it, and you say what each place to keep data is for: the screen, the app’s memory and the device."
+  },
+  "transferencia": {
+   "pt": "E se um recado novo entrar na lista e não aparecer? Trocar remember por rememberSaveable não ajuda: a lista é comum e muda por dentro, sem avisar a tela. Ela precisa ser um estado que o Compose observa.",
+   "en": "What if a new message enters the list and doesn’t show up? Swapping remember for rememberSaveable won’t help: it is a plain list that changes inside without telling the screen. It needs to be state that Compose observes."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem mora na lagoa",
+  "en": "Who lives in the pond"
+ },
+ "personagens": [
+  {
+   "nome": "Frog",
+   "arte": "p-frog",
+   "cor": "#a81c2a",
+   "papel": {
+    "pt": "Guia · perereca-de-olhos-vermelhos",
+    "en": "Guide · red-eyed tree frog"
+   },
+   "desc": {
+    "pt": "Dorme colada à folha e acorda de repente, como um aplicativo que volta do fundo. Pergunta: e se a pessoa sair no meio?",
+    "en": "Sleeps stuck to a leaf and wakes up suddenly, like an app coming back from the background. Asks: what if the person leaves halfway?"
+   }
+  },
+  {
+   "nome": "Dona Garça-Real",
+   "arte": "p-garca",
+   "cor": "#a81c2a",
+   "papel": {
+    "pt": "Primeira a testar · garça-real",
+    "en": "First to test · capped heron"
+   },
+   "desc": {
+    "pt": "Tem celular antigo, usa letra grande e não tem muita paciência. Se funcionar para ela, funciona.",
+    "en": "She has an old phone, uses large text and doesn’t have much patience. If it works for her, it works."
+   }
+  },
+  {
+   "nome": "Pitu",
+   "arte": "p-pitu",
+   "cor": "#a81c2a",
+   "papel": {
+    "pt": "Cheio de ideias · pitu, camarão de rio",
+    "en": "Full of ideas · pitu, a river shrimp"
+   },
+   "desc": {
+    "pt": "Quer pôr tudo na primeira tela. Ajuda a ver o que pode esperar e o que nem precisava existir.",
+    "en": "Wants to fit everything on the first screen. Pitu helps you see what can wait and what never needed to exist."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "O broche de todo dia",
+   "en": "The everyday pin"
+  },
+  "texto": {
+   "pt": "Você cria um aplicativo pequeno para uma pessoa ou um grupo: pelo menos duas telas, dados guardados no aparelho, uma tarefa assíncrona, uso sem internet, testes e uma revisão de acessibilidade. No meio, quem pediu muda uma regra. O resultado sai como projeto Android comum, e quem não tem computador conclui na versão simulada, com a mesma nota.",
+   "en": "You create a small app for a person or a group: at least two screens, data stored on the device, one asynchronous task, offline use, tests and an accessibility review. Halfway through, whoever asked for it changes a rule. The result is exported as a regular Android project, and anyone without a computer finishes in the simulated version, for the same grade."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Kotlin",
+    "en": "Kotlin"
+   },
+   "ev": {
+    "pt": "Tipos, nulos e organização.",
+    "en": "Types, nulls and organization."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Estado",
+    "en": "State"
+   },
+   "ev": {
+    "pt": "Ciclo de vida e dados no lugar certo.",
+    "en": "Life cycle and data in the right place."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Testes",
+    "en": "Tests"
+   },
+   "ev": {
+    "pt": "Falhas tratadas e acessibilidade.",
+    "en": "Handled failures and accessibility."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Utilidade",
+    "en": "Usefulness"
+   },
+   "ev": {
+    "pt": "Privacidade e explicação das escolhas.",
+    "en": "Privacy and explained choices."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "E se a pessoa sair no meio?",
+  "en": "What if the person leaves halfway?"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "O metal vem antes da cor",
+    "en": "Metal comes before color"
+   },
+   "d": {
+    "pt": "O filete do broche é o tipo; o esmalte é o valor, que só cabe onde há espaço. Um espaço vazio é o null, e você cuida dele antes do forno.",
+    "en": "The pin’s metal line is the type; the enamel is the value, which only fits where there is room. An empty space is null, and you take care of it before the kiln."
+   }
+  },
+  {
+   "t": {
+    "pt": "Maltratar faz parte",
+    "en": "Torture is part of it"
+   },
+   "d": {
+    "pt": "Girar, sair, negar e desconectar são missões, e não surpresas.",
+    "en": "Turning, leaving, denying and disconnecting are missions, not surprises."
+   }
+  },
+  {
+   "t": {
+    "pt": "Pedir só o necessário",
+    "en": "Ask only for what you need"
+   },
+   "d": {
+    "pt": "Permissão se pede na hora certa, e a recusa é respeitada.",
+    "en": "Permission is asked at the right time, and a refusal is respected."
+   }
+  },
+  {
+   "t": {
+    "pt": "Funciona com letra grande",
+    "en": "Works with large text"
+   },
+   "d": {
+    "pt": "Toda tela é conferida com letra grande, leitor de tela e aparelho pequeno.",
+    "en": "Every screen is checked with large text, a screen reader and a small device."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "koala-app",
+  "nome": "Koala.app",
+  "texto": {
+   "pt": "O Koala.app já está no ar e é gratuito: crie aplicativos com Flutter e Dart, direto no navegador.",
+   "en": "Koala.app is already live and free: build apps with Flutter and Dart, right in the browser."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "Kotlin e Android são marcas de seus donos; este é um projeto independente. A perereca-de-olhos-vermelhos vive do México ao norte da América do Sul. Não pegue anfíbios na natureza: a pele deles é muito sensível.",
+  "en": "Kotlin and Android are trademarks of their owners; this is an independent project. The red-eyed tree frog lives from Mexico to northern South America. Don’t handle wild amphibians: their skin is very sensitive."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Metal",
+    "en": "Metal"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Esmalte",
+    "en": "Enamel"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Forno",
+    "en": "Kiln"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Lapela",
+    "en": "Lapel"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Pin",
+   "nome_pt": "Broche",
+   "ato": 1,
+   "comp": {
+    "pt": "Primeiro programa, val e var, tipos, texto, funções e saída",
+    "en": "First program, val and var, types, text, functions and output"
+   },
+   "missao": {
+    "pt": "Gravar o primeiro recado.",
+    "en": "Engrave the first message."
+   },
+   "sabe": {
+    "pt": "Escolher entre val e var, com motivo.",
+    "en": "Choose between val and var, with a reason."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Gap",
+   "nome_pt": "Vão",
+   "ato": 1,
+   "comp": {
+    "pt": "Null safety: valores nulos, chamada segura (?.), valor padrão (?:), condições e when",
+    "en": "Null safety: null values, safe calls (?.), default values (?:), conditions and when"
+   },
+   "missao": {
+    "pt": "Lidar com recado sem remetente.",
+    "en": "Handle a message with no sender."
+   },
+   "sabe": {
+    "pt": "Evitar a quebra por ausência sem forçar com !!.",
+    "en": "Avoid crashes from missing values without forcing it with !!."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Tray",
+   "nome_pt": "Bandeja",
+   "ato": 1,
+   "comp": {
+    "pt": "Listas, mapas, laços, map, filter e lambdas",
+    "en": "Lists, maps, loops, map, filter and lambdas"
+   },
+   "missao": {
+    "pt": "Separar os recados por morador.",
+    "en": "Sort the messages by resident."
+   },
+   "sabe": {
+    "pt": "Distinguir coleção só de leitura da que muda.",
+    "en": "Tell a read-only collection from one that changes."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Mold",
+   "nome_pt": "Molde",
+   "ato": 1,
+   "comp": {
+    "pt": "Classes, data class, object, enum, sealed class e extensões",
+    "en": "Classes, data classes, object, enum, sealed classes and extensions"
+   },
+   "missao": {
+    "pt": "Desenhar recado, lembrete e aviso sem confundir.",
+    "en": "Shape message, reminder and notice without mixing them up."
+   },
+   "sabe": {
+    "pt": "Tratar todos os casos no when, sem ramo inútil.",
+    "en": "Handle every case in when, with no useless branch."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Enamel",
+   "nome_pt": "Esmalte",
+   "ato": 2,
+   "comp": {
+    "pt": "Jetpack Compose: funções de tela, linhas, colunas, modificadores, imagem, tema e prévia",
+    "en": "Jetpack Compose: screen functions, rows, columns, modifiers, images, themes and previews"
+   },
+   "missao": {
+    "pt": "Criar o cartão do recado.",
+    "en": "Create the message card."
+   },
+   "sabe": {
+    "pt": "Manter a tela legível com letra grande e aparelho pequeno.",
+    "en": "Keep the screen legible with large text on a small device."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Tap",
+   "nome_pt": "Toque",
+   "ato": 2,
+   "comp": {
+    "pt": "Estado, recomposição, elevação de estado, formulários e validação",
+    "en": "State, recomposition, state hoisting, forms and validation"
+   },
+   "missao": {
+    "pt": "Fazer o contador e a lista responderem ao toque.",
+    "en": "Make the counter and the list respond to touch."
+   },
+   "sabe": {
+    "pt": "Dar um só dono a cada estado.",
+    "en": "Give each piece of state a single owner."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Turn",
+   "nome_pt": "Giro",
+   "ato": 2,
+   "comp": {
+    "pt": "Ciclo de vida, rotação, rememberSaveable, ViewModel e navegação",
+    "en": "Life cycle, rotation, rememberSaveable, ViewModel and navigation"
+   },
+   "missao": {
+    "pt": "Impedir que o recado suma quando a tela gira.",
+    "en": "Stop the message from vanishing when the screen turns."
+   },
+   "sabe": {
+    "pt": "Guardar cada informação na camada certa.",
+    "en": "Keep each piece of information in the right layer."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Kiln",
+   "nome_pt": "Forno",
+   "ato": 3,
+   "comp": {
+    "pt": "Corrotinas, suspend, escopo, cancelamento, Flow e erros",
+    "en": "Coroutines, suspend, scope, cancellation, Flow and errors"
+   },
+   "missao": {
+    "pt": "Carregar a previsão de chuva sem travar.",
+    "en": "Load the rain forecast without freezing."
+   },
+   "sabe": {
+    "pt": "Mostrar carregando, pronto e erro, e cancelar ao sair.",
+    "en": "Show loading, ready and error, and cancel on exit."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Pocket",
+   "nome_pt": "Bolso",
+   "ato": 3,
+   "comp": {
+    "pt": "Room, DataStore, API com Retrofit, uso sem internet e sincronização",
+    "en": "Room, DataStore, APIs with Retrofit, offline use and syncing"
+   },
+   "missao": {
+    "pt": "Usar o caderno no meio da mata.",
+    "en": "Use the notebook deep in the forest."
+   },
+   "sabe": {
+    "pt": "Preservar os dados e resolver conflito com regra clara.",
+    "en": "Keep the data and solve conflicts with a clear rule."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Pond",
+   "nome_pt": "Lagoa",
+   "ato": 3,
+   "comp": {
+    "pt": "Permissões, notificações, microfone e localização, bateria, privacidade e segredos",
+    "en": "Permissions, notifications, microphone and location, battery, privacy and secrets"
+   },
+   "missao": {
+    "pt": "Registrar o som de uma perereca sem pedir acesso demais.",
+    "en": "Record a tree frog’s call without asking for too much access."
+   },
+   "sabe": {
+    "pt": "Pedir permissão na hora certa e respeitar a recusa.",
+    "en": "Ask for permission at the right time and respect a refusal."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Polish",
+   "nome_pt": "Polimento",
+   "ato": 4,
+   "comp": {
+    "pt": "Testes, TalkBack, idiomas, desempenho, leitura de código antigo e assinatura",
+    "en": "Tests, TalkBack, languages, performance, reading legacy code and signing"
+   },
+   "missao": {
+    "pt": "Preparar o aplicativo para a Dona Garça-Real.",
+    "en": "Get the app ready for Dona Garça-Real."
+   },
+   "sabe": {
+    "pt": "Concluir a tarefa com leitor de tela e proteger a regra com teste.",
+    "en": "Complete the task with a screen reader and protect the rule with a test."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Lapel",
+   "nome_pt": "Lapela",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: um aplicativo pequeno, útil e entregue",
+    "en": "Final project: a small, useful, delivered app"
+   },
+   "missao": {
+    "pt": "Prender o broche que alguém vai usar todo dia.",
+    "en": "Pin on the brooch someone will wear every day."
+   },
+   "sabe": {
+    "pt": "Entregar um aplicativo que resiste a girar, sair, negar e desconectar.",
+    "en": "Deliver an app that survives turning, leaving, denying and disconnecting."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "O campo guarda o que foi digitado com remember. A Dona Garça-Real escreveu “Levar o remédio às 8h” e vai virar o celular.",
+     "en": "The field keeps what was typed with remember. Dona Garça-Real wrote “Take the medicine at 8” and is about to turn the phone."
+    },
+    "situacao_fim": {
+     "pt": "O campo voltou vazio. Ela não apagou nada: só girou o aparelho.",
+     "en": "The field came back empty. She didn’t delete anything: she only turned the phone."
+    },
+    "pergunta": {
+     "pt": "O que aparece no campo depois do giro?",
+     "en": "What shows in the field after the turn?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O texto inteiro",
+       "en": "The whole text"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "É o que ela esperava. Mas remember tem um limite, que aparece no giro.",
+       "en": "That’s what she expected. But remember has a limit, and it shows when the phone turns."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: o campo fica vazio",
+       "en": "Nothing: the field is empty"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. O que remember guardava foi embora com a tela.",
+       "en": "That’s it. What remember was keeping went away with the screen."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Só o começo do texto",
+       "en": "Only the start of the text"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "O texto é guardado inteiro ou não é guardado. Ele não se parte no giro.",
+       "en": "The text is kept whole or not at all. It doesn’t split on the turn."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "O nome é remember, “lembrar”, e mesmo assim ele esqueceu. Antes do giro, a cada letra digitada, o texto continuava lá.",
+     "en": "It’s called remember, and still it forgot. Before the turn, with each letter typed, the text was still there."
+    },
+    "situacao_fim": {
+     "pt": "remember vale enquanto a tela é a mesma, mesmo que ela seja redesenhada muitas vezes. No giro, o Android fecha a tela e cria outra.",
+     "en": "remember lasts while the screen is the same, even if it is redrawn many times. On a turn, Android closes the screen and creates another."
+    },
+    "pergunta": {
+     "pt": "Por que o texto sumiu?",
+     "en": "Why did the text vanish?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A tela foi destruída e criada de novo",
+       "en": "The screen was destroyed and created again"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. É o comportamento padrão do Android ao girar.",
+       "en": "That’s it. It is Android’s default behavior on rotation."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O celular dela é antigo",
+       "en": "Her phone is old"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Num celular novo acontece igual. Experimente pensar no que o giro faz com a tela.",
+       "en": "It happens on a new phone too. Think about what the turn does to the screen."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ela não apertou Salvar",
+       "en": "She didn’t press Save"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Ela ainda estava escrevendo. Um rascunho não deveria sumir por causa de um giro.",
+       "en": "She was still writing. A draft shouldn’t vanish because of a turn."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "Falta escolher o conserto. Ela precisa continuar girando o celular para enxergar melhor. Uma pista: saveable, em inglês, quer dizer “que pode ser salvo”.",
+     "en": "Now choose the fix. She needs to keep turning the phone to see better. A hint: saveable means “it can be saved and restored”."
+    },
+    "situacao_fim": {
+     "pt": "Com rememberSaveable, o texto é guardado antes de a tela fechar e volta na tela nova. Para durar até amanhã, o rascunho iria para o aparelho.",
+     "en": "With rememberSaveable, the text is kept before the screen closes and comes back on the new one. To last until tomorrow, the draft would go to the device’s storage."
+    },
+    "pergunta": {
+     "pt": "Qual mudança resolve?",
+     "en": "Which change fixes it?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Impedir a tela de girar",
+       "en": "Stop the screen from turning"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Esconderia o problema e atrapalharia justamente quem precisa girar.",
+       "en": "It would hide the problem and get in the way of the very person who needs to turn it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Tirar o remember",
+       "en": "Remove remember"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Aí o texto voltaria a ser vazio a cada redesenho: nem digitar funcionaria.",
+       "en": "Then the text would go back to empty on every redraw: not even typing would work."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Trocar remember por rememberSaveable",
+       "en": "Swap remember for rememberSaveable"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Ele guarda o valor e o devolve quando a tela é recriada.",
+       "en": "That’s it. It keeps the value and gives it back when the screen is recreated."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-garca",
+  "aviso": {
+   "pt": "O celular da Dona Garça-Real",
+   "en": "Dona Garça-Real’s phone"
+  },
+  "convite": {
+   "pt": "Dona Garça-Real escreve um recado e gira o celular. Preveja o que acontece e conserte o código.",
+   "en": "Dona Garça-Real writes a message and turns her phone. Predict what happens and fix the code."
+  },
+  "comeco": {
+   "pt": "E se a pessoa girar o celular no meio?",
+   "en": "What if the person turns the phone halfway?"
+  },
+  "certo": {
+   "pt": "Boa! Olhe o celular.",
+   "en": "Nice! Look at the phone."
+  },
+  "acabou": {
+   "pt": "Pronto: o recado ficou no lugar.",
+   "en": "Done: the message stayed put."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Recado salvo",
+    "en": "Message saved"
+   },
+   "texto": {
+    "pt": "Você previu, achou o motivo e trocou uma palavra. No jogo, você ainda prova com um teste e decide o que deve durar até amanhã.",
+    "en": "You predicted, found the reason and changed one word. In the game, you also prove it with a test and decide what should last until tomorrow."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 4, com a linguagem Kotlin, se os testes do compilador no navegador derem certo.",
+   "en": "The first slice brings worlds 1 to 4, with the Kotlin language, if the tests of the compiler in the browser work out."
+  },
+  "mundos": [
+   "Pin",
+   "Gap",
+   "Tray",
+   "Mold"
+  ]
+ }
+}
